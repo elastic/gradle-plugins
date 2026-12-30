@@ -17,7 +17,7 @@ repositories {
 
 dependencies {
     implementation("com.gradle.develocity:com.gradle.develocity.gradle.plugin:4.2.2")
-    implementation("com.gradle:common-custom-user-data-gradle-plugin:2.8.0")
+    implementation("com.gradle:common-custom-user-data-gradle-plugin:2.8.1")
     implementation(project(":libs:utils"))
     implementation(project(":plugins:lifecycle"))
     implementation(project(":plugins:vault"))
